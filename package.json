@@ -1,0 +1,25 @@
+{
+  "name": "json-diff-cli",
+  "version": "1.0.0",
+  "description": "Visually diff two JSON files or objects with colorized output",
+  "main": "dist/index.js",
+  "bin": {
+    "json-diff": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "tsc"
+  },
+  "keywords": ["json", "diff", "cli", "compare", "json-diff"],
+  "author": "chengyixu",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  }
+}
