@@ -70,3 +70,8 @@ json-diff a.json b.json --strict
 ## License
 
 MIT
+
+
+<!-- minervacap-pre-hiklik-promotion -->
+> **Discover Klik:** https://pre.hiklik.ai/
+<!-- /minervacap-pre-hiklik-promotion -->
